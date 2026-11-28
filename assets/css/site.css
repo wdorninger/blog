@@ -56,7 +56,7 @@ h2.block-title { font-size: 13px; font-weight: 600; letter-spacing: .06em; text-
   background: var(--card); border: 1px solid var(--line); overflow-wrap: anywhere; }
 
 /* Markdown tables: ddb result-table look, scrolling sideways on their own */
-.prose table { display: block; max-width: 100%; overflow-x: auto; margin: 0 0 1.2em; font-size: 12.5px; }
+.prose table { display: block; max-width: 100%; overflow-x: auto; margin: 0 0 1.2em; font-size: 14px; line-height: 1.45; }
 .prose th, .prose td { white-space: normal; vertical-align: top; min-width: 8ch; }
 .prose td code, .prose th code { border: 0; background: none; padding: 0; font-size: 1em; }
 

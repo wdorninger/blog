@@ -16,7 +16,7 @@ level each one points to, and keep their history, because many of them change du
 ## The identifier hierarchy
 
 <div class="panel" style="font-size:14px;line-height:1.5;margin:0 0 1.2em">
-<table style="font-size:13px">
+<table>
 <tr><th>Level</th><th>What it is</th><th>Identifiers at this level</th></tr>
 <tr><td><b>1 · Issuer</b></td><td>The legal entity that issued the instrument</td><td>LEI, national company numbers, PermID (Organization), <code>ID_BB_COMPANY</code></td></tr>
 <tr><td><b>2 · Instrument / issue</b></td><td>The security itself (one share class, one bond issue), independent of where it trades</td><td>ISIN, CUSIP / CINS, WKN, Valor, Common Code, Share Class FIGI, PermID (Instrument), CFI, FISN</td></tr>
