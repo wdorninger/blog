@@ -6,7 +6,7 @@ order: 10
 summary: How FX value dates are calculated (T+2, the T+1 and T+0 exceptions, holiday rules, USD holidays, the 5pm New York roll), the standard tenors (ON, TN, SN, SW, 1M …), end-of-month and IMM dates.
 updated: 2026-11-28
 tags: [fx, value-dates, spot, tenors, calendars, holidays]
-related: [fx/fx-forwards-swaps, fx/fx-ndf-onshore-offshore, fx/fx-quoting-conventions, market-data/timezones-dst]
+related: [fx/fx-tenor-structure, fx/fx-forward-points-outrights, fx/fx-forwards-swaps, fx/fx-ndf-onshore-offshore, fx/fx-quoting-conventions, market-data/timezones-dst]
 ---
 
 The **value date** is the day both currencies of an FX trade are actually paid. Value-date logic is the core
@@ -59,7 +59,7 @@ table per currency with its source and update it at least annually.</div>
 * **NZD/USD** rolls at **7am Auckland time**. **USD/SAR** rolls at midday, Riyadh time.
 * The 5pm NY roll falls at **different London and Asian local times** through the year, because the US,
   UK/EU and New Zealand change clocks on different dates. London FX publishes a table of these offsets. See
-  [Time zones and daylight saving]({% link _kb/market-data/timezones-dst.md %}).
+  [Time zones and daylight saving]({{ site.baseurl }}{% link _kb/market-data/timezones-dst.md %}).
 * Practical consequence: a trade done in Sydney on Tuesday morning local time is still on **Monday's trade
   date** in New York, until the NY 5pm roll.
 
@@ -77,6 +77,8 @@ table per currency with its source and update it at least annually.</div>
 | Broken date | | Any business date that is not a standard tenor |
 | `IMM` dates | | Third Wednesday of March, June, September, December |
 
+The full tenor grammar, option expiry/delivery dates and standard grids are in [Tenor structure and date generation]({{ site.baseurl }}{% link _kb/fx/fx-tenor-structure.md %}).
+
 **Month and year tenors are calculated from the spot date, not the trade date.** Two adjustment rules:
 
 * **Modified following:** if the date is a holiday, move to the next business day, unless that crosses into
@@ -91,7 +93,7 @@ table per currency with its source and update it at least annually.</div>
 * Per currency: holiday calendar (effective-dated) and weekend days.
 * Rules: USD-holiday treatment, T+1-holiday rule (with LatAm exceptions), end-to-end rule, IMM dates.
 * For NDFs: the **fixing date** derived backwards from the value date. See
-  [NDFs and onshore/offshore]({% link _kb/fx/fx-ndf-onshore-offshore.md %}).
+  [NDFs and onshore/offshore]({{ site.baseurl }}{% link _kb/fx/fx-ndf-onshore-offshore.md %}).
 
 ## Sources
 

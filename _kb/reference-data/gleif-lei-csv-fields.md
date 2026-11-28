@@ -10,7 +10,7 @@ related: [reference-data/gleif, data-management/fuzzy-matching]
 redirect_from: [/finance/gleif-scripts/, /finance/gleif-scirpts/]
 ---
 
-Scripts for loading the [GLEIF LEI golden copy]({% link _kb/reference-data/gleif.md %}) into Postgres:
+Scripts for loading the [GLEIF LEI golden copy]({{ site.baseurl }}{% link _kb/reference-data/gleif.md %}) into Postgres:
 the CSV header, the shortened table column names, the `CREATE TABLE` script and the `\COPY` commands.
 
 ## CSV column names

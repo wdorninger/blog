@@ -10,7 +10,7 @@ related: [entity-identifiers/siren, reference-data/insee-sirene-stock-unite-lega
 redirect_from: [/finance/siret/]
 ---
 
-SIRET identifiers are 14-digit codes that identify a specific establishment (site/branch) of a legal entity in France. It extends the [SIREN]({% link _kb/entity-identifiers/siren.md %}) of the legal unit.
+SIRET identifiers are 14-digit codes that identify a specific establishment (site/branch) of a legal entity in France. It extends the [SIREN]({{ site.baseurl }}{% link _kb/entity-identifiers/siren.md %}) of the legal unit.
 
 * SIREN: national identifier for a legal unit (the company/organization). 9 digits. Validation: the 9th digit is a Luhn check digit. Use to identify or join at the company/legal-entity level.
 * SIRET: identifier for a specific establishment/site of that legal unit. 14 digits (SIREN + NIC) = SIREN (9 digits) + NIC (5 digits). NIC = 4-digit establishment sequence + 1 check digit. 

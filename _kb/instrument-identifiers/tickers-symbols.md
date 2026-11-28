@@ -34,7 +34,7 @@ own, they change with corporate actions, and they are recycled.
 | France / Euronext | Mnemonic, 2–5 letters | `BNP` | |
 | Japan (TSE) | 4-character securities code. Since 2024, new codes can contain letters | `7203`, `130A` | Assigned by the Securities Identification Code Committee (SICC) |
 | Hong Kong | Numeric, up to 5 digits | `5` / `0005` | Usually displayed with leading zeros |
-| China (SSE, SZSE) | 6 digits | `600519` | The prefix shows the exchange and board. See [national codes]({% link _kb/instrument-identifiers/national-codes.md %}) |
+| China (SSE, SZSE) | 6 digits | `600519` | The prefix shows the exchange and board. See [national codes]({{ site.baseurl }}{% link _kb/instrument-identifiers/national-codes.md %}) |
 | Korea (KRX) | 6 digits | `005930` | |
 | Taiwan (TWSE) | 4 digits (ETFs longer) | `2330` | |
 | India (NSE / BSE) | NSE: alphabetic symbol. BSE: 6-digit scrip code | `RELIANCE` / `500325` | |

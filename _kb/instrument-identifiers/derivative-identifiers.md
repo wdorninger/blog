@@ -45,7 +45,7 @@ that depend on the group. `X` means "not applicable / unknown".
 | `T` | Referential instruments (currencies, indices, rates …) | |
 | `M` | Others / miscellaneous | |
 
-Full group and attribute tables are in [CFI classification]({% link _kb/classifications/cfi.md %}).
+Full group and attribute tables are in [CFI classification]({{ site.baseurl }}{% link _kb/classifications/cfi.md %}).
 
 * MiFIR requires the CFI in FIRDS reference data and transaction reports.
 * The CFI can **change** during the life of an instrument, for example when shares become fully paid or terms

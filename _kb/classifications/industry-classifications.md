@@ -25,7 +25,7 @@ Industry classifications fall into two families:
 | **TRBC** | LSEG (Refinitiv) | Economic sector › business sector › industry group › industry › activity (5 levels) | 10 digits | Licensed | LSEG data and indices | LSEG TRBC documentation |
 | **BICS** | Bloomberg | Sector › industry group › industry › sub-industry (up to 7 levels) | Numeric codes | Bloomberg licence | Bloomberg analytics, including fixed income and private companies | Bloomberg (`BICS_*` fields) |
 | **ISIC** Rev. 5 | UN Statistics Division | Section (letter) › division (2) › group (3) › class (4) | `A`, `01`, `011`, `0111` | Free | International statistics. The basis of NACE | [unstats.un.org ISIC](https://unstats.un.org/unsd/classifications/Econ/isic) |
-| **NACE** Rev. 2.1 | Eurostat (EU regulation) | Section › division › group › class | `A`, `01`, `01.1`, `01.11` | Free | EU statistics, registers, ESG / Taxonomy, ECB / AnaCredit | [NACE]({% link _kb/classifications/nace.md %}) · [Eurostat](https://ec.europa.eu/eurostat/web/nace) |
+| **NACE** Rev. 2.1 | Eurostat (EU regulation) | Section › division › group › class | `A`, `01`, `01.1`, `01.11` | Free | EU statistics, registers, ESG / Taxonomy, ECB / AnaCredit | [NACE]({{ site.baseurl }}{% link _kb/classifications/nace.md %}) · [Eurostat](https://ec.europa.eu/eurostat/web/nace) |
 | **NAICS** 2022 | US Census Bureau with Statistics Canada / INEGI | Sector (2 digits, 20 sectors) › … › national industry (6 digits) | 2–6 digits, for example `522110` | Free | US / CA / MX statistics, government, credit | [census.gov/naics](https://www.census.gov/naics/) |
 | **SIC** (1987) | US OSHA / OMB (legacy) | Division › major group (2) › industry group (3) › industry (4) | 4 digits, for example `6021` | Free | **SEC EDGAR** still assigns SIC codes to filers. Legacy credit data | [OSHA SIC manual](https://www.osha.gov/data/sic-manual) |
 | **National variants** | National statistics offices | Usually NACE / ISIC based | for example **NAF** (France, INSEE), **WZ** (Germany), **SIC 2007** (UK Companies House), **ANZSIC**, **JSIC** | Free | National registers | National statistical offices |
@@ -53,7 +53,7 @@ GICS ◄──► ICB ◄──► TRBC ◄──► BICS   (no official mapping
 * Keep the **source**: the official register code (for example NAF from SIRENE) versus a vendor's
   assignment can differ for the same company.
 * Classify at the right level: **entity** (company), not instrument, except for asset-class schemes such as
-  [CFI]({% link _kb/classifications/cfi.md %}).
+  [CFI]({{ site.baseurl }}{% link _kb/classifications/cfi.md %}).
 * Check licences before publishing GICS or ICB codes externally.
 
 ## Sources

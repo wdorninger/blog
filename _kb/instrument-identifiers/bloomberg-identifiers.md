@@ -101,7 +101,7 @@ the new company's data.</div>
 
 <div class="notice warn"><b>Share-class separators differ by vendor.</b> Bloomberg writes <code>BRK/B US</code>,
 exchanges write <code>BRK.B</code>, and others use <code>BRK-B</code> or <code>BRKb</code>. Normalise them
-through the FIGI, not string rules. See <a href="{% link _kb/instrument-identifiers/tickers-symbols.md %}">Tickers
+through the FIGI, not string rules. See <a href="{{ site.baseurl }}{% link _kb/instrument-identifiers/tickers-symbols.md %}">Tickers
 and trading symbols</a>.</div>
 
 ## Sources

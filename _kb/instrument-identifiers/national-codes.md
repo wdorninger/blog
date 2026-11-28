@@ -11,7 +11,7 @@ related: [instrument-identifiers/isin, instrument-identifiers/cusip-cins, instru
 
 Before ISIN, every market had its own securities number, and most of them are still in daily use in their
 home markets: on statements, in custody messages, in retail systems and in regulatory reports. For
-[CUSIP]({% link _kb/instrument-identifiers/cusip-cins.md %}) and [SEDOL]({% link _kb/instrument-identifiers/sedol.md %})
+[CUSIP]({{ site.baseurl }}{% link _kb/instrument-identifiers/cusip-cins.md %}) and [SEDOL]({{ site.baseurl }}{% link _kb/instrument-identifiers/sedol.md %})
 see their own articles.
 
 ## Europe
@@ -46,7 +46,7 @@ true for securities from other countries. Look those up.</div>
 
 | Code | Market | Format | Notes |
 |---|---|---|---|
-| **CUSIP** | US / CA | 9 characters | See [CUSIP and CINS]({% link _kb/instrument-identifiers/cusip-cins.md %}) |
+| **CUSIP** | US / CA | 9 characters | See [CUSIP and CINS]({{ site.baseurl }}{% link _kb/instrument-identifiers/cusip-cins.md %}) |
 | **B3 ticker** | Brazil | 4 letters + type number, for example `PETR3` (common), `PETR4` (preferred), `xxxx11` (units, ETFs, FIIs) | ISINs are `BR…`, for example `BRPETRACNPR6`, and not derivable |
 | **BMV ticker** | Mexico | Letters + series, for example `WALMEX *` | The series matters, so store ticker + series. `*` = single series |
 

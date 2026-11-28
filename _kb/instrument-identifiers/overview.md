@@ -34,26 +34,26 @@ identifier points to, never "up" or "down" a level.</div>
 
 | Identifier | Issuer / standard | Level | Length | Format (regex) | Check digit | Reused? | Licence | On corporate actions |
 |---|---|---|---|---|---|---|---|---|
-| [ISIN]({% link _kb/instrument-identifiers/isin.md %}) | NNAs, ANNA · ISO 6166 | Instrument | 12 | `^[A-Z]{2}[A-Z0-9]{9}[0-9]$` | Luhn (letters → numbers) | Never | Free to use; bulk feeds licensed | New on redomicile, many mergers and reverse splits (US), and interim lines |
-| [CUSIP]({% link _kb/instrument-identifiers/cusip-cins.md %}) | CUSIP Global Services · ANSI X9.6 | Instrument | 9 | `^[0-9A-Z]{6}[0-9A-Z*@#]{2}[0-9]$` | Mod 10 "double-add-double" | Not reassigned | Licensed (CGS) | New on issuer name change and reverse split (US practice) |
-| [CINS]({% link _kb/instrument-identifiers/cusip-cins.md %}) | CGS | Instrument (non-US/CA) | 9 | `^[A-Z][0-9A-Z]{5}[0-9A-Z*@#]{2}[0-9]$` | As CUSIP | Not reassigned | Licensed | As CUSIP |
-| [SEDOL]({% link _kb/instrument-identifiers/sedol.md %}) | LSEG SEDOL Masterfile | Market / line | 7 | `^[0-9BCDFGHJKLMNPQRSTVWXYZ]{6}[0-9]$` | Weighted 1-3-1-7-3-9 mod 10 | Not reassigned | Licensed (LSEG) | New for new market or currency lines; usually kept on a name change |
-| [WKN]({% link _kb/instrument-identifiers/national-codes.md %}) | WM Datenservice (DE) | Instrument | 6 | `^[A-Z0-9]{6}$` | None | — | Licensed (WM) | Follows the DE ISIN |
-| [Valor]({% link _kb/instrument-identifiers/national-codes.md %}) | SIX Financial Information (CH) | Instrument | 5–9 | `^[0-9]{5,9}$` | None | — | Licensed (SIX) | Follows the CH ISIN |
-| [Common Code]({% link _kb/instrument-identifiers/national-codes.md %}) | Euroclear / Clearstream | Instrument | 9 | `^[0-9]{9}$` | None | — | Via the ICSDs | Basis of `XS` ISINs |
-| [FIGI]({% link _kb/instrument-identifiers/figi.md %}) | OMG · ANSI X9.145; Bloomberg RA | Venue | 12 | `^[B-DF-HJ-NP-TV-Z]{2}G[B-DF-HJ-NP-TV-Z0-9]{8}[0-9]$` | As CUSIP over 11 chars | Never | Free (MIT) | Usually kept on ticker or name change; new on a new listing |
-| [Composite FIGI]({% link _kb/instrument-identifiers/figi.md %}) | OMG; Bloomberg | Country | 12 | as FIGI | As FIGI | Never | Free | Kept across venue moves within a country |
-| [Share Class FIGI]({% link _kb/instrument-identifiers/figi.md %}) | OMG; Bloomberg | Instrument (global) | 12 | as FIGI | As FIGI | Never | Free | Kept while the share class exists |
-| [Bloomberg ticker]({% link _kb/instrument-identifiers/bloomberg-identifiers.md %}) | Bloomberg | Country or venue | var. | `TICKER EXCH YellowKey` | None | **Yes** | Bloomberg terms | Changes with the exchange ticker |
-| [RIC]({% link _kb/instrument-identifiers/ric-permid.md %}) | LSEG | Venue / quote | var. | `ROOT.SUFFIX` | None | **Yes** (old one gets `^`) | LSEG terms | Changes with ticker or venue; old RIC retired |
-| [PermID]({% link _kb/instrument-identifiers/ric-permid.md %}) | LSEG | Org / instrument / quote | numeric | `^[0-9]{1,13}$` | None | Never | Free via permid.org | Persistent |
-| [Exchange ticker]({% link _kb/instrument-identifiers/tickers-symbols.md %}) | Each exchange | Venue | 1–6+ | market specific | None | **Yes** | Exchange | Changes freely; recycled after delisting |
-| [MIC]({% link _kb/instrument-identifiers/tickers-symbols.md %}) | ISO 10383 (SWIFT RA) | Venue | 4 | `^[A-Z0-9]{4}$` | None | No | Free | — |
-| [CFI]({% link _kb/instrument-identifiers/derivative-identifiers.md %}) | ISO 10962, assigned by NNAs | Instrument (classification) | 6 | `^[A-Z]{6}$` | None | n/a | Free | Can change when terms change |
-| [FISN]({% link _kb/instrument-identifiers/derivative-identifiers.md %}) | ISO 18774, assigned by NNAs | Instrument (short name) | ≤ 35 | `^[^/]{1,15}/[^/]{1,19}$` | None | n/a | Free | Changes with the issuer name |
-| [UPI]({% link _kb/instrument-identifiers/derivative-identifiers.md %}) | ISO 4914, DSB | OTC product | 12 | `^QZ[A-Z0-9]{9}[0-9]$` | Yes (last character) | Never | DSB fees | n/a |
-| [OTC ISIN]({% link _kb/instrument-identifiers/derivative-identifiers.md %}) | DSB | OTC instrument | 12 | `^EZ[A-Z0-9]{9}[0-9]$` | As ISIN | Never | DSB fees | n/a |
-| [National codes]({% link _kb/instrument-identifiers/national-codes.md %}) | JPX, KRX, SSE/SZSE, HKEX, TWSE, BSE/NSE, ASX … | Instrument or listing | 3–6 | market specific | Mostly none | Varies | Exchange | See article |
+| [ISIN]({{ site.baseurl }}{% link _kb/instrument-identifiers/isin.md %}) | NNAs, ANNA · ISO 6166 | Instrument | 12 | `^[A-Z]{2}[A-Z0-9]{9}[0-9]$` | Luhn (letters → numbers) | Never | Free to use; bulk feeds licensed | New on redomicile, many mergers and reverse splits (US), and interim lines |
+| [CUSIP]({{ site.baseurl }}{% link _kb/instrument-identifiers/cusip-cins.md %}) | CUSIP Global Services · ANSI X9.6 | Instrument | 9 | `^[0-9A-Z]{6}[0-9A-Z*@#]{2}[0-9]$` | Mod 10 "double-add-double" | Not reassigned | Licensed (CGS) | New on issuer name change and reverse split (US practice) |
+| [CINS]({{ site.baseurl }}{% link _kb/instrument-identifiers/cusip-cins.md %}) | CGS | Instrument (non-US/CA) | 9 | `^[A-Z][0-9A-Z]{5}[0-9A-Z*@#]{2}[0-9]$` | As CUSIP | Not reassigned | Licensed | As CUSIP |
+| [SEDOL]({{ site.baseurl }}{% link _kb/instrument-identifiers/sedol.md %}) | LSEG SEDOL Masterfile | Market / line | 7 | `^[0-9BCDFGHJKLMNPQRSTVWXYZ]{6}[0-9]$` | Weighted 1-3-1-7-3-9 mod 10 | Not reassigned | Licensed (LSEG) | New for new market or currency lines; usually kept on a name change |
+| [WKN]({{ site.baseurl }}{% link _kb/instrument-identifiers/national-codes.md %}) | WM Datenservice (DE) | Instrument | 6 | `^[A-Z0-9]{6}$` | None | — | Licensed (WM) | Follows the DE ISIN |
+| [Valor]({{ site.baseurl }}{% link _kb/instrument-identifiers/national-codes.md %}) | SIX Financial Information (CH) | Instrument | 5–9 | `^[0-9]{5,9}$` | None | — | Licensed (SIX) | Follows the CH ISIN |
+| [Common Code]({{ site.baseurl }}{% link _kb/instrument-identifiers/national-codes.md %}) | Euroclear / Clearstream | Instrument | 9 | `^[0-9]{9}$` | None | — | Via the ICSDs | Basis of `XS` ISINs |
+| [FIGI]({{ site.baseurl }}{% link _kb/instrument-identifiers/figi.md %}) | OMG · ANSI X9.145; Bloomberg RA | Venue | 12 | `^[B-DF-HJ-NP-TV-Z]{2}G[B-DF-HJ-NP-TV-Z0-9]{8}[0-9]$` | As CUSIP over 11 chars | Never | Free (MIT) | Usually kept on ticker or name change; new on a new listing |
+| [Composite FIGI]({{ site.baseurl }}{% link _kb/instrument-identifiers/figi.md %}) | OMG; Bloomberg | Country | 12 | as FIGI | As FIGI | Never | Free | Kept across venue moves within a country |
+| [Share Class FIGI]({{ site.baseurl }}{% link _kb/instrument-identifiers/figi.md %}) | OMG; Bloomberg | Instrument (global) | 12 | as FIGI | As FIGI | Never | Free | Kept while the share class exists |
+| [Bloomberg ticker]({{ site.baseurl }}{% link _kb/instrument-identifiers/bloomberg-identifiers.md %}) | Bloomberg | Country or venue | var. | `TICKER EXCH YellowKey` | None | **Yes** | Bloomberg terms | Changes with the exchange ticker |
+| [RIC]({{ site.baseurl }}{% link _kb/instrument-identifiers/ric-permid.md %}) | LSEG | Venue / quote | var. | `ROOT.SUFFIX` | None | **Yes** (old one gets `^`) | LSEG terms | Changes with ticker or venue; old RIC retired |
+| [PermID]({{ site.baseurl }}{% link _kb/instrument-identifiers/ric-permid.md %}) | LSEG | Org / instrument / quote | numeric | `^[0-9]{1,13}$` | None | Never | Free via permid.org | Persistent |
+| [Exchange ticker]({{ site.baseurl }}{% link _kb/instrument-identifiers/tickers-symbols.md %}) | Each exchange | Venue | 1–6+ | market specific | None | **Yes** | Exchange | Changes freely; recycled after delisting |
+| [MIC]({{ site.baseurl }}{% link _kb/instrument-identifiers/tickers-symbols.md %}) | ISO 10383 (SWIFT RA) | Venue | 4 | `^[A-Z0-9]{4}$` | None | No | Free | — |
+| [CFI]({{ site.baseurl }}{% link _kb/instrument-identifiers/derivative-identifiers.md %}) | ISO 10962, assigned by NNAs | Instrument (classification) | 6 | `^[A-Z]{6}$` | None | n/a | Free | Can change when terms change |
+| [FISN]({{ site.baseurl }}{% link _kb/instrument-identifiers/derivative-identifiers.md %}) | ISO 18774, assigned by NNAs | Instrument (short name) | ≤ 35 | `^[^/]{1,15}/[^/]{1,19}$` | None | n/a | Free | Changes with the issuer name |
+| [UPI]({{ site.baseurl }}{% link _kb/instrument-identifiers/derivative-identifiers.md %}) | ISO 4914, DSB | OTC product | 12 | `^QZ[A-Z0-9]{9}[0-9]$` | Yes (last character) | Never | DSB fees | n/a |
+| [OTC ISIN]({{ site.baseurl }}{% link _kb/instrument-identifiers/derivative-identifiers.md %}) | DSB | OTC instrument | 12 | `^EZ[A-Z0-9]{9}[0-9]$` | As ISIN | Never | DSB fees | n/a |
+| [National codes]({{ site.baseurl }}{% link _kb/instrument-identifiers/national-codes.md %}) | JPX, KRX, SSE/SZSE, HKEX, TWSE, BSE/NSE, ASX … | Instrument or listing | 3–6 | market specific | Mostly none | Varies | Exchange | See article |
 
 Other vendor keys you will meet: **FactSet** Permanent Identifiers (6 characters plus a level suffix such as
 `-S` security, `-R` regional, `-L` listing, `-E` entity), **S&P Capital IQ** company, security and
@@ -64,7 +64,7 @@ They follow the same pattern: a permanent internal key per level, cross-referenc
 
 * **Use your own surrogate key** for the instrument and for each listing. Every public identifier is then an
   effective-dated attribute in a cross-reference table, never the primary key. See
-  [Identifier changes during corporate actions]({% link _kb/instrument-identifiers/corporate-actions-impact.md %}).
+  [Identifier changes during corporate actions]({{ site.baseurl }}{% link _kb/instrument-identifiers/corporate-actions-impact.md %}).
 * **Instrument level:** ISIN is the best global key, with share class FIGI as an open alternative. Keep CUSIP,
   SEDOL, WKN and Valor as cross-references, because downstream systems, custodians and regulators ask for them.
 * **Listing level:** pair *ISIN + MIC (+ currency)*, or use the venue FIGI. Do not use tickers as keys: they are

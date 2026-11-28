@@ -126,7 +126,7 @@ ISIN exists. Validate against a reference file.</div>
 | Rights issue | Temporary ISINs for nil-paid rights (and sometimes interim or fully-paid lines). They expire |
 | Bond tap | Fungible taps keep the ISIN. Non-fungible taps get a temporary ISIN until they become fungible |
 
-See [Identifier changes during corporate actions]({% link _kb/instrument-identifiers/corporate-actions-impact.md %}).
+See [Identifier changes during corporate actions]({{ site.baseurl }}{% link _kb/instrument-identifiers/corporate-actions-impact.md %}).
 
 ## Gotchas for reference data
 

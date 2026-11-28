@@ -56,11 +56,11 @@ Bloomberg ESG, CDP (climate disclosures), plus specialist and NGO datasets.
 1. Key ESG facts by **entity** (LEI or vendor entity ID), with the reporting period, source, and reported vs
    estimated flag.
 2. Roll up and down **legal hierarchies**. Many ESG metrics are reported at group level, so use the
-   [GLEIF]({% link _kb/reference-data/gleif.md %}) parent relationships.
+   [GLEIF]({{ site.baseurl }}{% link _kb/reference-data/gleif.md %}) parent relationships.
 3. Map **instruments to issuers** (ISIN → issuer LEI), with special handling for green, social and
    sustainability-linked bonds (use-of-proceeds data at instrument level).
 4. Map activities to **NACE / NAICS / GICS** for Taxonomy eligibility and exclusions. See
-   [industry classifications]({% link _kb/classifications/industry-classifications.md %}).
+   [industry classifications]({{ site.baseurl }}{% link _kb/classifications/industry-classifications.md %}).
 
 ## Sources
 

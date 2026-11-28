@@ -14,5 +14,5 @@ grouped by area of the financial data industry:
 Articles are updated in place and show the date of their last change. The blog will carry occasional comments
 and notes on what's new. Links to the old post addresses redirect to the new pages.
 
-New in this release: a separate [SIREN]({% link _kb/entity-identifiers/siren.md %}) page and starter articles on
-[ISIN]({% link _kb/instrument-identifiers/isin.md %}), market-data levels and the MT564 notification.
+New in this release: a separate [SIREN]({{ site.baseurl }}{% link _kb/entity-identifiers/siren.md %}) page and starter articles on
+[ISIN]({{ site.baseurl }}{% link _kb/instrument-identifiers/isin.md %}), market-data levels and the MT564 notification.

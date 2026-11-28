@@ -6,7 +6,7 @@ order: 30
 summary: The main FX fixings (WM/Reuters 4pm London, ECB reference rates), interest-rate benchmarks after LIBOR (SOFR, €STR, SONIA, TONA, SARON, EURIBOR), their publication times and the EU/UK Benchmarks Regulation.
 updated: 2026-11-28
 tags: [fixings, benchmarks, fx, interest-rates, bmr, libor-transition]
-related: [market-data/timezones-dst, fx/fx-ndf-onshore-offshore, regulatory/mifir-emir-reference-data]
+related: [market-data/risk-free-rates, market-data/timezones-dst, fx/fx-ndf-onshore-offshore, regulatory/mifir-emir-reference-data]
 ---
 
 A **fixing** is a reference price published once at a defined time by a defined methodology. Valuations,
@@ -21,10 +21,14 @@ reference data in its own right: **source, time and zone, calendar, methodology,
 | WMR intraday and other fixes | LSEG | Hourly, plus Asian fixes (Tokyo, Sydney, Singapore …) | Regional valuation |
 | **ECB euro foreign exchange reference rates** | ECB | ~16:00 CET, published daily for about 30 currencies | **Information only**. The ECB says they are not for transactions. Used in accounting and statistics |
 | **Bloomberg BFIX** | Bloomberg | Every 30 minutes | Alternative fixing source |
-| NDF fixings | Central banks and local providers | Local time | See [NDFs]({% link _kb/fx/fx-ndf-onshore-offshore.md %}) |
+| NDF fixings | Central banks and local providers | Local time | See [NDFs]({{ site.baseurl }}{% link _kb/fx/fx-ndf-onshore-offshore.md %}) |
 | **CNY central parity** | CFETS / PBoC | 09:15 Beijing | Centre of the onshore `CNY` trading band |
 
 ## Interest-rate benchmarks after LIBOR
+
+The full list of risk-free rates by currency, with administrators, links and historical data, is in
+[Risk-free rates worldwide]({{ site.baseurl }}{% link _kb/market-data/risk-free-rates.md %}).
+
 
 USD LIBOR ended in June 2023 (synthetic settings ran until September 2024). GBP, CHF, EUR and JPY LIBOR
 ended in 2021–22.
@@ -55,7 +59,7 @@ adjustments) and the administrator's **BMR status**.
 ## Market data management
 
 * Map each fixing to the **time zone** of its publication. A 4pm London fix is 15:00 UTC in summer and 16:00
-  UTC in winter. See [Time zones and daylight saving]({% link _kb/market-data/timezones-dst.md %}).
+  UTC in winter. See [Time zones and daylight saving]({{ site.baseurl }}{% link _kb/market-data/timezones-dst.md %}).
 * Keep the **publication calendar** separate from the currency calendar, because fixings are sometimes
   published on local holidays and sometimes not.
 * Expect **restatements**: some benchmarks can be corrected after first publication within a defined window.

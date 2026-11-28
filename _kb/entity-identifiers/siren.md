@@ -19,8 +19,8 @@ the SIRENE register, and it stays with the legal unit for its whole life.
 | Length | 9 digits |
 | Check digit | The last digit; the full number passes the Luhn algorithm |
 | Issuer | INSEE (SIRENE register) |
-| Level | Legal unit (company). Establishments get a [SIRET]({% link _kb/entity-identifiers/siret.md %}) |
-| Bulk source | [StockUniteLegale]({% link _kb/reference-data/insee-sirene-stock-unite-legale.md %}) |
+| Level | Legal unit (company). Establishments get a [SIRET]({{ site.baseurl }}{% link _kb/entity-identifiers/siret.md %}) |
+| Bulk source | [StockUniteLegale]({{ site.baseurl }}{% link _kb/reference-data/insee-sirene-stock-unite-legale.md %}) |
 | GLEIF registration authority | `RA000189` (SIRENE) |
 
 ## Relationship to SIRET and VAT

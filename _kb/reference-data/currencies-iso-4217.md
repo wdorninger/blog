@@ -6,7 +6,7 @@ order: 3
 summary: ISO 4217 alphabetic and numeric codes, minor units, funds and precious-metal codes, recent redenominations, non-ISO market codes such as CNH, and where to get the official list.
 updated: 2026-11-28
 tags: [iso-4217, currencies, code-lists, fx]
-related: [reference-data/countries-iso-3166, fx/fx-quoting-conventions, fx/fx-ndf-onshore-offshore]
+related: [fx/currency-conventions, reference-data/countries-iso-3166, fx/fx-quoting-conventions, fx/fx-ndf-onshore-offshore]
 ---
 
 ## ISO 4217 at a glance
@@ -38,7 +38,7 @@ list two (funds codes) and list three (historic denominations). Amendments are p
 
 | Code | Meaning | Note |
 |---|---|---|
-| `CNH` | Offshore Chinese renminbi (Hong Kong) | The ISO code is `CNY`. `CNH` is a market convention for the offshore deliverable market. See [Onshore and offshore currencies]({% link _kb/fx/fx-ndf-onshore-offshore.md %}) |
+| `CNH` | Offshore Chinese renminbi (Hong Kong) | The ISO code is `CNY`. `CNH` is a market convention for the offshore deliverable market. See [Onshore and offshore currencies]({{ site.baseurl }}{% link _kb/fx/fx-ndf-onshore-offshore.md %}) |
 | `CNT` | Offshore renminbi in Taiwan (some platforms) | Non-standard |
 | `GBX` / `GBp` | Pence sterling | Prices of UK shares are often quoted in **pence**. Divide by 100 to get `GBP`. Same idea for `ZAc` (cents, Johannesburg) and `ILA` (agorot, Tel Aviv) |
 | `USX`, `EUX` | Cents (some vendors) | Vendor specific |
@@ -68,7 +68,7 @@ Historic prices and amounts must keep the old code.
 * Store **ISO alpha code** as the key, plus numeric code, minor units, name and validity dates.
 * Keep **minor units** separate from **rate precision**: `JPY` amounts have 0 decimals, but `EUR/JPY` rates
   have 2 or 3. FX quote precision is a property of the currency **pair**. See
-  [FX quoting conventions]({% link _kb/fx/fx-quoting-conventions.md %}).
+  [FX quoting conventions]({{ site.baseurl }}{% link _kb/fx/fx-quoting-conventions.md %}).
 * Link currencies to **settlement calendars** (holidays per currency), not just per country. Shared currencies
   (EUR) use **TARGET2** days for settlement.
 * London FX keeps a readable [currency code list](http://www.londonfx.co.uk/ccylist.html) with decimals, and

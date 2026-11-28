@@ -64,9 +64,9 @@ exists.</div>
 * **Load monthly** and keep history: never delete expired MICs, because old trades refer to them.
 * Join venue reference data on MIC: **trading hours, time zone, calendar, currency, settlement cycle** and
   vendor exchange codes (Bloomberg `EXCH_CODE`, RIC suffix). See
-  [Tickers, trading symbols and MIC]({% link _kb/instrument-identifiers/tickers-symbols.md %}).
+  [Tickers, trading symbols and MIC]({{ site.baseurl }}{% link _kb/instrument-identifiers/tickers-symbols.md %}).
 * Map MICs to **ISO 3166 country** (in the file) and to **time zones** (not in the file; maintain this
-  yourself. See [Time zones and daylight saving]({% link _kb/market-data/timezones-dst.md %})).
+  yourself. See [Time zones and daylight saving]({{ site.baseurl }}{% link _kb/market-data/timezones-dst.md %})).
 * Vendor exchange codes are **not** one-to-one with MICs. Keep an explicit mapping table per vendor.
 
 ## Related code lists

@@ -36,7 +36,7 @@ related: [instrument-identifiers/derivative-identifiers, reference-data/mic-iso-
 | **ISIN** | Instrument identifier in transaction reports. OTC derivatives ToTV get a DSB `EZ` ISIN |
 | **MIC** | Venue of execution (segment MIC). `XOFF` and `XXXX` for off-venue |
 | **National IDs for natural persons** | Ranked by country (national ID, passport, CONCAT code) |
-| **Clock sync** | RTS 25 (UTC). See [Time zones]({% link _kb/market-data/timezones-dst.md %}) |
+| **Clock sync** | RTS 25 (UTC). See [Time zones]({{ site.baseurl }}{% link _kb/market-data/timezones-dst.md %}) |
 
 ### 2024 MiFIR review
 
@@ -54,7 +54,7 @@ OTC-derivative transparency. Implementation is phased over 2025–2027. Check ES
   Under the CPMI-IOSCO **Critical Data Elements** (CDE) guidance, they increasingly use the same data
   elements.
 
-See [CFI, FISN, UPI, OTC ISIN and UTI]({% link _kb/instrument-identifiers/derivative-identifiers.md %}).
+See [CFI, FISN, UPI, OTC ISIN and UTI]({{ site.baseurl }}{% link _kb/instrument-identifiers/derivative-identifiers.md %}).
 
 ## Reference data checklist
 

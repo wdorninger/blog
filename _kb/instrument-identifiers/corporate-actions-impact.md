@@ -12,7 +12,7 @@ related: [instrument-identifiers/overview, corporate-actions/mt564, instrument-i
 Identifier changes are the most common cause of broken positions, missing prices and failed reconciliations
 in reference data. The table below shows the **typical** behaviour. Market practice and vendor rules vary,
 so always confirm against the corporate-action announcement (for example an
-[MT564]({% link _kb/corporate-actions/mt564.md %}) with the old and new identifiers) and the vendor's change file.
+[MT564]({{ site.baseurl }}{% link _kb/corporate-actions/mt564.md %}) with the old and new identifiers) and the vendor's change file.
 
 ## Matrix
 

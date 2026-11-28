@@ -66,9 +66,9 @@ assignment date and validate against the edition in force at the time.</div>
 * The CFI **can change** during an instrument's life (for example partly paid → fully paid, or a change of
   form). Keep it effective-dated.
 * The CFI is not an industry classification. For the issuer's business use GICS, ICB or NACE. See
-  [industry classifications]({% link _kb/classifications/industry-classifications.md %}).
+  [industry classifications]({{ site.baseurl }}{% link _kb/classifications/industry-classifications.md %}).
 
 ## Sources
 
 ISO 10962:2021 · SIX (ISO 10962 maintenance agency) · ANNA · [ESMA FIRDS](https://registers.esma.europa.eu) ·
-see also [CFI, FISN, UPI]({% link _kb/instrument-identifiers/derivative-identifiers.md %}).
+see also [CFI, FISN, UPI]({{ site.baseurl }}{% link _kb/instrument-identifiers/derivative-identifiers.md %}).

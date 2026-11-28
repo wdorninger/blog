@@ -58,7 +58,7 @@ the season.</div>
 * **Trade date ≠ calendar date.**
   * FX trade dates roll at **17:00 New York**, so Asian Monday-morning trading belongs to the **Monday** trade
     date, while late New York Friday trades are already in the next value-date cycle.
-    See [FX value dates]({% link _kb/fx/fx-spot-value-dates.md %}).
+    See [FX value dates]({{ site.baseurl }}{% link _kb/fx/fx-spot-value-dates.md %}).
   * CME Globex sessions start on the **previous evening** (Chicago time). A trade at 18:00 CT on Sunday has
     Monday's trade date.
   * Exchanges publish a **business date** or trading-session date field. Use it, rather than deriving the date
@@ -66,7 +66,7 @@ the season.</div>
 * **End-of-day prices** are snapshots at local market closes, so "close" happens 14 times around the
   globe. A global portfolio valuation mixes closes taken at different UTC times, unless you use a single
   snapshot (for example 4pm London for FX).
-  See [Fixings and benchmarks]({% link _kb/market-data/fixings-benchmarks.md %}).
+  See [Fixings and benchmarks]({{ site.baseurl }}{% link _kb/market-data/fixings-benchmarks.md %}).
 * **DST transition nights:** local times like 02:30 on the US spring-forward Sunday **don't exist**, and times
   between 01:00 and 02:00 on the autumn-back Sunday **happen twice**. Schedulers and parsers must handle both.
 * **Holiday calendars and DST interact.** Early closes ("half days") and sessions that change their UTC

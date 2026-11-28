@@ -39,8 +39,8 @@ important banks (D-SIBs) too.
 * **Golden sources and ownership** for counterparties, legal hierarchies, instruments, prices and FX rates,
   with documented upstream sources (GLEIF, registers, vendors).
 * **Identifiers:** LEI for counterparties, consistent instrument identifiers, ISO country and currency codes
-  (see [entity identifiers]({% link _kb/entity-identifiers/overview.md %}) and
-  [instrument identifiers]({% link _kb/instrument-identifiers/overview.md %})).
+  (see [entity identifiers]({{ site.baseurl }}{% link _kb/entity-identifiers/overview.md %}) and
+  [instrument identifiers]({{ site.baseurl }}{% link _kb/instrument-identifiers/overview.md %})).
 * **Data lineage** from source to report, with transformations documented.
 * **Data quality management:** dimensions (completeness, accuracy, timeliness, consistency), thresholds,
   issue management.
