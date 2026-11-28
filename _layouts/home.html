@@ -1,0 +1,40 @@
+---
+layout: default
+---
+<section class="hero">
+  <div class="eyebrow">Knowledge base · Financial reference data</div>
+  <h1 class="page-title">{{ page.heading | default: site.title }}</h1>
+  <p class="lede">{{ page.intro | default: site.tagline }}</p>
+  <div class="bar">
+    <a class="btn" href="{{ '/kb/' | relative_url }}">Browse the knowledge base</a>
+    <a class="btn secondary" href="{{ '/posts/' | relative_url }}">Read the blog</a>
+  </div>
+</section>
+
+<h2 class="block-title">Sections</h2>
+<div class="cards">
+{%- for s in site.data.sections %}
+  {%- assign n = site.kb | where: 'section', s.id | size %}
+  {%- if n > 0 %}
+  <a class="card panel" href="{{ '/kb/' | append: s.id | append: '/' | relative_url }}">
+    <h3>{{ s.title }} <span class="count">{{ n }} article{% if n != 1 %}s{% endif %}</span></h3>
+    <p>{{ s.summary }}</p>
+  </a>
+  {%- endif %}
+{%- endfor %}
+</div>
+
+<div class="columns">
+  <div>
+    <h2 class="block-title">Recently updated</h2>
+    {%- assign recent = site.kb | sort: 'updated' | reverse | slice: 0, 6 %}
+    {% include article-list.html items=recent section=true %}
+  </div>
+  <div>
+    <h2 class="block-title">From the blog</h2>
+    {%- assign latest = site.posts | slice: 0, 5 %}
+    {% include article-list.html items=latest date='date' %}
+    <p class="muted" style="font-size:13px"><a href="{{ '/posts/' | relative_url }}">All posts →</a></p>
+  </div>
+</div>
+{{ content }}

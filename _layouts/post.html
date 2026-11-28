@@ -1,0 +1,25 @@
+---
+layout: default
+---
+<article>
+  <div class="article-head" style="max-width:74ch">
+    <nav class="breadcrumb"><a href="{{ '/posts/' | relative_url }}">Blog</a></nav>
+    <h1 class="page-title">{{ page.title }}</h1>
+    <div class="meta">
+      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%d %B %Y' }}</time>
+      {%- if page.tags.size > 0 %}<span class="tags">{% for t in page.tags %}<a class="tag" href="{{ '/tags/' | relative_url }}#{{ t | slugify }}">{{ t }}</a>{% endfor %}</span>{% endif %}
+    </div>
+  </div>
+  <div class="prose">{{ content }}</div>
+  {%- if page.kb %}
+  <div class="see-also"><div class="panel"><h3>In the knowledge base</h3><ul>
+    {%- for r in page.kb %}{% assign path = '_kb/' | append: r | append: '.md' %}{% assign d = site.kb | where: 'relative_path', path | first %}
+    {%- if d %}<li><a href="{{ d.url | relative_url }}">{{ d.title }}</a>{% if d.summary %} <span class="muted">— {{ d.summary }}</span>{% endif %}</li>{% endif %}
+    {%- endfor %}
+  </ul></div></div>
+  {%- endif %}
+  <nav class="post-nav">
+    <span>{% if page.previous %}<span class="muted">Older</span><a href="{{ page.previous.url | relative_url }}">{{ page.previous.title }}</a>{% endif %}</span>
+    <span style="text-align:right">{% if page.next %}<span class="muted">Newer</span><a href="{{ page.next.url | relative_url }}">{{ page.next.title }}</a>{% endif %}</span>
+  </nav>
+</article>

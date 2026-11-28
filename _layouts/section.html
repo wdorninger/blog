@@ -1,0 +1,20 @@
+---
+layout: default
+---
+{%- assign s = site.data.sections | where: 'id', page.section | first -%}
+{%- assign docs = site.kb | where: 'section', page.section | sort: 'order' -%}
+{%- assign groups = docs | group_by: 'group' -%}
+<div class="article-head">
+  <nav class="breadcrumb"><a href="{{ '/kb/' | relative_url }}">Knowledge base</a></nav>
+  <h1 class="page-title">{{ s.title }}</h1>
+  <p class="lede">{{ s.summary }}</p>
+  <div class="meta">{{ docs.size }} article{% if docs.size != 1 %}s{% endif %}</div>
+</div>
+{%- if content != '' %}<div class="prose">{{ content }}</div>{% endif %}
+{%- if docs.size == 0 %}
+<div class="notice"><b>Coming soon.</b> No articles in this section yet.</div>
+{%- endif %}
+{%- for g in groups %}
+  {%- if groups.size > 1 and g.name and g.name != '' %}<h3 class="group-title">{{ g.name }}</h3>{% endif %}
+  {% include article-list.html items=g.items %}
+{%- endfor %}

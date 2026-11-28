@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="{{ site.lang | default: 'en' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>try { var t = localStorage.getItem('ddb-theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+  {% seo %}
+  {% feed_meta %}
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect x='3' y='3' width='10' height='10' rx='2' fill='%23b8913a'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="{{ '/assets/css/ddb.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+</head>
+<body>
+  {% include header.html %}
+  <main><div class="wrap">{{ content }}</div></main>
+  {% include footer.html %}
+  <script src="{{ '/assets/js/theme.js' | relative_url }}"></script>
+</body>
+</html>

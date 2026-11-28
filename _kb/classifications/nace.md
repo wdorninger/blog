@@ -1,9 +1,12 @@
 ---
-title: "NACE Code"
-layout: single
-tags: [finance, nace, classification]
-categories: [blog]
-author_profile: true
+title: "NACE"
+section: classifications
+group: Industry
+order: 10
+summary: The EU statistical classification of economic activities — four levels from section letter to 4-digit class.
+updated: 2025-11-09
+tags: [nace, eurostat, industry-classification]
+redirect_from: [/blog/nace-code/]
 ---
 
 A NACE code is a standardized classification system used in the European Union to categorize 

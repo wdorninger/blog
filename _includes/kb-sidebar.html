@@ -1,0 +1,23 @@
+{%- assign cur = site.data.sections | where: 'id', page.section | first -%}
+{%- assign docs = site.kb | where: 'section', page.section | sort: 'order' -%}
+{%- assign groups = docs | group_by: 'group' -%}
+<aside class="kb-sidebar" aria-label="Section navigation">
+  <h4><a href="{{ '/kb/' | append: page.section | append: '/' | relative_url }}">{{ cur.title }}</a></h4>
+  {%- for g in groups %}
+    {%- if groups.size > 1 and g.name and g.name != '' %}<div class="grp">{{ g.name }}</div>{% endif %}
+    <ul>
+    {%- for d in g.items %}
+      <li><a href="{{ d.url | relative_url }}"{% if d.url == page.url %} aria-current="page"{% endif %}>{{ d.title }}</a></li>
+    {%- endfor %}
+    </ul>
+  {%- endfor %}
+  <details>
+    <summary>Other sections</summary>
+    <ul>
+    {%- for s in site.data.sections %}
+      {%- if s.id != page.section %}{% assign n = site.kb | where: 'section', s.id | size %}
+      {%- if n > 0 %}<li><a href="{{ '/kb/' | append: s.id | append: '/' | relative_url }}">{{ s.title }}</a></li>{% endif %}{% endif %}
+    {%- endfor %}
+    </ul>
+  </details>
+</aside>

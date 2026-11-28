@@ -1,0 +1,17 @@
+{%- assign url = page.url -%}
+<div class="site-header"><div class="wrap">
+  <header>
+    <a class="brand" href="{{ '/' | relative_url }}"><span class="brand-mark" aria-hidden="true"></span><h1>{{ site.title }}</h1></a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="{{ '/kb/' | relative_url }}"{% if url contains '/kb/' %} aria-current="page"{% endif %}>Knowledge base</a>
+      <a href="{{ '/posts/' | relative_url }}"{% if url contains '/posts/' %} aria-current="page"{% endif %}>Blog</a>
+      <a href="{{ '/tags/' | relative_url }}"{% if url == '/tags/' %} aria-current="page"{% endif %}>Tags</a>
+      <a href="{{ '/about/' | relative_url }}"{% if url == '/about/' %} aria-current="page"{% endif %}>About</a>
+    </nav>
+    <select id="theme" aria-label="Colour theme">
+      <option value="">Auto</option>
+      <option value="light">Light</option>
+      <option value="dark">Dark</option>
+    </select>
+  </header>
+</div></div>

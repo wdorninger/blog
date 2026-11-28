@@ -1,0 +1,18 @@
+---
+layout: default
+---
+<div class="article-head">
+  <div class="eyebrow">Knowledge base</div>
+  <h1 class="page-title">{{ page.title }}</h1>
+  {%- if page.summary %}<p class="lede">{{ page.summary }}</p>{% endif %}
+</div>
+{{ content }}
+{%- for s in site.data.sections %}
+  {%- assign docs = site.kb | where: 'section', s.id | sort: 'order' %}
+  {%- if docs.size > 0 %}
+  <section>
+    <h2 class="block-title"><a href="{{ '/kb/' | append: s.id | append: '/' | relative_url }}" style="color:inherit;text-decoration:none">{{ s.title }}</a></h2>
+    {% include article-list.html items=docs %}
+  </section>
+  {%- endif %}
+{%- endfor %}

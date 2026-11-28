@@ -1,9 +1,13 @@
 ---
-title: "Entity Identifiers: Global and Local Data Sources"
-layout: single
-tags: [finance, lei, legal entity]
-categories: [blog]
-author_profile: true
+title: "Entity identifiers: global and national sources"
+section: entity-identifiers
+group: Overview
+order: 1
+summary: Where legal-entity identifiers come from — GLEIF, OpenCorporates, commercial providers and 40+ national business registers.
+updated: 2025-11-11
+tags: [lei, legal-entity, registers]
+related: [reference-data/gleif, entity-identifiers/siren, entity-identifiers/siret]
+redirect_from: [/blog/entity-identifiers/]
 ---
 
 **Global open data sources:**

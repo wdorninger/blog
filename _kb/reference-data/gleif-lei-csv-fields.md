@@ -1,12 +1,20 @@
 ---
-title: "GLEIF National Identifiers - Scripts"
-layout: single
-tags: [finance, gleif, entity identifiers]
-categories: [finance]
-author_profile: false
+title: "GLEIF LEI golden copy: CSV fields and Postgres load"
+section: reference-data
+group: Global
+order: 11
+summary: Column list of the LEI golden-copy CSV, a matching Postgres table, and psql \COPY commands for LEI and registration-authority files.
+updated: 2025-11-11
+tags: [gleif, lei, postgres, scripts]
+related: [reference-data/gleif, data-management/fuzzy-matching]
+redirect_from: [/finance/gleif-scripts/, /finance/gleif-scirpts/]
 ---
 
-CSV column names:
+Scripts for loading the [GLEIF LEI golden copy]({% link _kb/reference-data/gleif.md %}) into Postgres:
+the CSV header, the shortened table column names, the `CREATE TABLE` script and the `\COPY` commands.
+
+## CSV column names
+
 {% highlight csv %}
 LEI,
 Entity.LegalName,
@@ -349,7 +357,7 @@ ConformityFlag
 {% endhighlight %}
 
 
-Table column names:
+## Table column names
 {% highlight csv %}
 LEI,
 E_LegalName,
@@ -692,7 +700,7 @@ ConformityFlag
 {% endhighlight %}
 
 
-Table creation scripts:
+## Table creation script
 {% highlight sql %}
 CREATE TABLE lei_reference_data (
     LEI TEXT,
@@ -1040,8 +1048,32 @@ CREATE INDEX lei_reference_data_i001 on lei_reference_data(E_LegalName);
 
 {% endhighlight %}
 
-Load data command:
+## Load the data
 {% highlight sql %}
 psql -h <host> -p <port> -U <username> -d <database_name>
 \COPY lei_reference_data FROM 'gleif\20250624-0000-gleif-goldencopy-lei2-golden-copy.csv' WITH (FORMAT csv, HEADER true, QUOTE '"', ENCODING 'UTF8');
 {% endhighlight %}
+
+
+## Registration authorities
+
+Header: "Registration_Authority_Code","Country","Country_Code","Jurisdiction","International_name_of_Register","Local_name_of_Register","Intern_org_responsible_for_Register","Local_org_responsible_for_Register","Website","Comments"
+
+{% highlight sql %}
+CREATE TABLE lei_registration_authorities (
+    Registration_Authority_Code TEXT,
+    Country TEXT,
+    Country_Code TEXT,
+    Jurisdiction TEXT,
+    International_name_of_Register TEXT,
+    Local_name_of_Register TEXT,
+    Intern_org_responsible_for_Register TEXT,
+    Local_org_responsible_for_Register TEXT,
+    Website TEXT,
+    Comments TEXT
+)
+
+\COPY lei_registration_authorities FROM 'C:\Testdata\gleif\2024-11-20_ra-list-v1.8.1.csv' WITH (FORMAT csv, HEADER true, QUOTE '"', ENCODING 'UTF8');
+{% endhighlight %}
+
+

@@ -1,0 +1,23 @@
+# Knowledge-base sections, in display order. `id` = folder under _kb/ and URL /kb/<id>/.
+# A section is shown only once it has at least one article.
+- id: entity-identifiers
+  title: Entity identifiers
+  summary: "LEI, national company numbers (SIREN/SIRET, Companies House, KvK …), DUNS and BIC."
+- id: instrument-identifiers
+  title: Instrument identifiers
+  summary: "ISIN, CUSIP, SEDOL, FIGI, CFI, FISN, tickers and RICs, and how they map to each other."
+- id: reference-data
+  title: Reference data sources
+  summary: "Open and commercial sources (GLEIF, INSEE SIRENE, ANNA, OpenFIGI, vendors): files, fields and loading."
+- id: classifications
+  title: Classifications
+  summary: "Industry and instrument classification schemes such as NACE, NAICS, GICS, ICB and CFI."
+- id: market-data
+  title: Market data
+  summary: "Level 1 and Level 2 data, pricing, exchange feeds and venue identifiers."
+- id: corporate-actions
+  title: Corporate actions
+  summary: "Event types and messaging, ISO 15022 MT564 and ISO 20022 seev."
+- id: data-management
+  title: Data management
+  summary: "Entity matching, fuzzy matching, data quality and tooling (SQL, Postgres, DuckDB)."

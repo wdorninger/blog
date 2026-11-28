@@ -1,0 +1,39 @@
+---
+layout: default
+---
+{%- assign sec = site.data.sections | where: 'id', page.section | first -%}
+{%- assign me = page.relative_path | remove_first: '_kb/' | remove: '.md' | remove: '.markdown' -%}
+<div class="kb-layout">
+  {% include kb-sidebar.html %}
+  <article>
+    <div class="article-head">
+      <nav class="breadcrumb"><a href="{{ '/kb/' | relative_url }}">Knowledge base</a><span>/</span><a href="{{ '/kb/' | append: page.section | append: '/' | relative_url }}">{{ sec.title }}</a></nav>
+      <h1 class="page-title">{{ page.title }}</h1>
+      {%- if page.summary %}<p class="lede">{{ page.summary }}</p>{% endif %}
+      <div class="meta">
+        {%- if page.updated %}<span>Updated {{ page.updated | date: '%d %b %Y' }}</span>{% endif %}
+        {%- if page.tags.size > 0 %}<span class="tags">{% for t in page.tags %}<a class="tag" href="{{ '/tags/' | relative_url }}#{{ t | slugify }}">{{ t }}</a>{% endfor %}</span>{% endif %}
+      </div>
+    </div>
+    <div class="prose">{{ content }}</div>
+
+    {%- assign mentions = '' | split: '' -%}
+    {%- for p in site.posts %}{% if p.kb contains me %}{% assign mentions = mentions | push: p %}{% endif %}{% endfor -%}
+    {%- if page.related or mentions.size > 0 %}
+    <div class="see-also">
+      {%- if page.related %}
+      <div class="panel"><h3>Related articles</h3><ul>
+        {%- for r in page.related %}{% assign path = '_kb/' | append: r | append: '.md' %}{% assign d = site.kb | where: 'relative_path', path | first %}
+        {%- if d %}<li><a href="{{ d.url | relative_url }}">{{ d.title }}</a>{% if d.summary %} <span class="muted">— {{ d.summary }}</span>{% endif %}</li>{% endif %}
+        {%- endfor %}
+      </ul></div>
+      {%- endif %}
+      {%- if mentions.size > 0 %}
+      <div class="panel"><h3>Mentioned in the blog</h3><ul>
+        {%- for p in mentions %}<li><a href="{{ p.url | relative_url }}">{{ p.title }}</a> <span class="muted">{{ p.date | date: '%d %b %Y' }}</span></li>{% endfor %}
+      </ul></div>
+      {%- endif %}
+    </div>
+    {%- endif %}
+  </article>
+</div>

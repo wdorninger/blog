@@ -1,9 +1,13 @@
 ---
-title: "StockUniteLegale file description (SIREN)"
-layout: single
-tags: [finance, siren]
-categories: [finance]
-author_profile: true
+title: "INSEE SIRENE: StockUniteLegale file"
+section: reference-data
+group: France
+order: 20
+summary: Field-by-field French/English description of the SIRENE legal-unit stock file, with sample records.
+updated: 2025-11-11
+tags: [france, insee, siren]
+related: [entity-identifiers/siren, entity-identifiers/siret]
+redirect_from: [/finance/stock-unite-legale/]
 ---
 
 The following are the french and english translation for the fields in the StockUniteLegale file from the INSEE SIRENE database.

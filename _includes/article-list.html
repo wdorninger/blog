@@ -1,0 +1,13 @@
+{%- comment -%} Rows of KB articles or posts. Params: items, date ('updated' | 'date'), section (bool: show section name) {%- endcomment -%}
+<ul class="item-list">
+{%- for it in include.items %}
+  {%- if include.date == 'date' %}{% assign d = it.date %}{% else %}{% assign d = it.updated | default: it.date %}{% endif %}
+  <li>
+    <a class="title" href="{{ it.url | relative_url }}">{{ it.title }}</a>
+    {%- if d %}<span class="date">{{ d | date: '%d %b %Y' }}</span>{% endif %}
+    {%- assign s = it.summary | default: it.excerpt | strip_html | truncate: 180 %}
+    {%- if include.section %}{% assign sec = site.data.sections | where: 'id', it.section | first %}{% endif %}
+    {%- if s != '' or sec %}<span class="summary">{% if include.section and sec %}{{ sec.title }} · {% endif %}{{ s }}</span>{% endif %}
+  </li>
+{%- endfor %}
+</ul>

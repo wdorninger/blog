@@ -1,12 +1,16 @@
 ---
-title: "Fuzzy Matching"
-layout: single
-tags: [tech, fuzzy]
-categories:
-author_profile: true
+title: "Fuzzy name matching in Postgres"
+section: data-management
+group: Entity matching
+order: 10
+summary: Trigram similarity with pg_trgm — the <% operator, GIN trigram indexes and ranking by similarity score.
+updated: 2025-11-12
+tags: [postgres, pg_trgm, fuzzy-matching, entity-resolution]
+related: [reference-data/gleif-lei-csv-fields]
+redirect_from: [/fuzzy-matching/]
 ---
 
-# Postgres
+## Postgres
 The below shows how fuzzy matching can be done in Postgres using the pg_trgm extension. The example query finds all legal entity names similar to "GOLDEN".
 
 {% highlight sql %}
@@ -17,7 +21,9 @@ SELECT *
  WHERE e_legalname <% 'GOLDEN';
 {% endhighlight %}
 
-![2025-11-12-fuzzy-matching-query1.png](../assets/images/2025-11-12-fuzzy-matching-query1.png)
+Result: 
+
+![2025-11-12-fuzzy-matching-query1.png]({{ "/assets/images/2025-11-12-fuzzy-matching-query1.png" | relative_url }})
 
 The above is good however if one looks at the explain plan one sees that it performs a full table scan. To improve performance one can create a trigram 
 index on the column being searched. The index will speed up similarity operations like <% and functions like similarity()
@@ -36,6 +42,8 @@ SELECT similarity(e_legalname, 'GOLDENSOURCE'), *
  ORDER BY similarity(e_legalname, 'GOLDENSOURCE') desc
 {% endhighlight %}
 
-![2025-11-12-fuzzy-matching-query2.png](../assets/images/2025-11-12-fuzzy-matching-query2.png)
+Result:
+
+![2025-11-12-fuzzy-matching-query2.png]({{ "/assets/images/2025-11-12-fuzzy-matching-query2.png" | relative_url }})
 
 
