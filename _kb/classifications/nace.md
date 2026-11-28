@@ -6,6 +6,7 @@ order: 10
 summary: The EU statistical classification of economic activities — four levels from section letter to 4-digit class.
 updated: 2025-11-09
 tags: [nace, eurostat, industry-classification]
+related: [classifications/industry-classifications, classifications/gics, regulatory/esg-data]
 redirect_from: [/blog/nace-code/]
 ---
 
