@@ -1,6 +1,6 @@
 ---
 title: "New: FX and market data articles, all industry classifications, site search"
-date: 2026-11-29 18:00:00 +0000
+date: 2026-11-29 08:00:00 +0000
 tags: [site-news]
 kb: [fx/fx-currency-pair-reference-data, fx/fx-settlement-cls, fx/fx-pegs-regimes-currency-events, market-data/price-types-and-hierarchies, market-data/market-data-licensing, market-data/yield-curve-construction, classifications/nace]
 ---
