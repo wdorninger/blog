@@ -8,6 +8,11 @@
       <a href="{{ '/tags/' | relative_url }}"{% if url == '/tags/' %} aria-current="page"{% endif %}>Tags</a>
       <a href="{{ '/about/' | relative_url }}"{% if url == '/about/' %} aria-current="page"{% endif %}>About</a>
     </nav>
+    {%- unless url == '/search/' %}
+    <form class="site-search" role="search" action="{{ '/search/' | relative_url }}" method="get">
+      <input type="search" name="q" placeholder="Search  /" aria-label="Search the site" autocomplete="off">
+    </form>
+    {%- endunless %}
     <select id="theme" aria-label="Colour theme">
       <option value="">Auto</option>
       <option value="light">Light</option>

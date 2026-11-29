@@ -1,0 +1,24 @@
+---
+layout: null
+permalink: /search.json
+sitemap: false
+---
+{%- assign docs = site.kb | concat: site.posts -%}
+[
+{%- for d in docs -%}
+  {%- if d.section -%}
+    {%- assign sec = site.data.sections | where: "id", d.section | first -%}
+    {%- assign label = sec.title | default: d.section -%}
+  {%- else -%}
+    {%- assign label = "Blog" -%}
+  {%- endif -%}
+  {
+    "t": {{ d.title | jsonify }},
+    "u": {{ d.url | relative_url | jsonify }},
+    "s": {{ label | jsonify }},
+    "d": {{ d.summary | default: d.excerpt | strip_html | strip_newlines | jsonify }},
+    "k": {{ d.tags | join: " " | jsonify }},
+    "c": {{ d.content | markdownify | strip_html | normalize_whitespace | truncatewords: 2500, "" | jsonify }}
+  }{% unless forloop.last %},{% endunless %}
+{%- endfor -%}
+]
