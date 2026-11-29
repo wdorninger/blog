@@ -6,7 +6,7 @@ order: 55
 summary: How FX trades settle covering settlement (Herstatt) risk, CLS payment-versus-payment for 18 currencies and its daily timeline, CLSNet bilateral netting for 120+ currencies, standard settlement instructions, confirmations (MT300, MT304, ISO 20022), payment cut-offs, and the reference data each step needs.
 updated: 2026-11-29
 tags: [fx, settlement, cls, pvp, ssi, swift, confirmations]
-related: [fx/fx-contract-lifecycle, fx/fx-spot-value-dates, fx/fx-currency-pair-reference-data, market-data/trading-settlement-calendars]
+related: [fx/fx-contract-lifecycle, fx/fx-spot-value-dates, fx/fx-currency-pair-reference-data, market-data/trading-settlement-calendars, regulatory/eu-t1-settlement]
 ---
 
 An FX trade settles by **two payments** in two currencies, usually through two different payment systems in

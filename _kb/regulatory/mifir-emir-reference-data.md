@@ -4,9 +4,9 @@ section: regulatory
 group: Markets
 order: 20
 summary: The reference data regulators require for trading and derivatives (FIRDS, ToTV, transparency data, instrument and venue identifiers, LEI rules), and the EMIR / CFTC trade-reporting identifiers.
-updated: 2026-11-28
+updated: 2026-11-29
 tags: [mifid-ii, mifir, emir, firds, regulatory-reporting, lei]
-related: [instrument-identifiers/derivative-identifiers, reference-data/mic-iso-10383, instrument-identifiers/isin, regulatory/bcbs-239, fx/fx-regulation]
+related: [instrument-identifiers/derivative-identifiers, reference-data/mic-iso-10383, instrument-identifiers/isin, regulatory/regulatory-calendar, regulatory/eu-t1-settlement, fx/fx-regulation]
 ---
 
 ## MiFID II / MiFIR (EU, since January 2018; UK equivalent onshored)
@@ -40,9 +40,24 @@ related: [instrument-identifiers/derivative-identifiers, reference-data/mic-iso-
 
 ### 2024 MiFIR review
 
-The MiFIR / MiFID amendments of 2024 introduce **consolidated tapes** (bonds first, then equities and ETFs,
-then derivatives), changes to transparency for bonds and derivatives, and a move towards the **UPI** for
-OTC-derivative transparency. Implementation is phased over 2025–2027. Check ESMA's timeline.
+The MiFIR / MiFID amendments of 2024 (Regulation (EU) 2024/791 and Directive (EU) 2024/790) change both
+transparency and reference data. The main data-related steps:
+
+| Date | Change |
+|---|---|
+| **20–21 Apr 2026** | FIRDS **transparency quantitative reporting** decommissioned (last reporting day 31 March 2026). Venues no longer send transparency data to ESMA, because thresholds become static |
+| **1 Sep 2026** | Commission Delegated Regulation (EU) **2025/1003** on **OTC derivatives identifying reference data**: OTC derivatives subject to transparency are identified by **UPI-based reference data ("UPI+")** instead of the daily-issued DSB ISIN. Contract dates such as the expiry or effective date of a swap are *not* part of the identifier |
+| **1 Mar 2027** | Single application date for the **derivatives transparency package** (amended RTS 2, package orders, OTC derivatives CTP input/output). ESMA wants the new identifier to apply from this same date |
+
+Consolidated tape providers (CTPs) selected by ESMA:
+
+* **Bonds:** Ediphy (**fairCT**), selected July 2025, authorisation in progress.
+* **Shares and ETFs:** **EuroCTP**, authorised July 2026, live since **14 September 2026**.
+* **OTC derivatives:** **Etrading Software**, selected July 2026, authorisation in progress.
+
+The RTS 23 reference data changes (adapting FIRDS fields to the new regime) were put on hold by ESMA to
+let firms freeze their builds. Check ESMA's MiFIR review page and the FIRDS reporting instructions for the
+current field list. See also the [regulatory calendar]({{ site.baseurl }}{% link _kb/regulatory/regulatory-calendar.md %}).
 
 ## EMIR (EU) and other trade-reporting regimes
 
@@ -68,4 +83,7 @@ See [CFI, FISN, UPI, OTC ISIN and UTI]({{ site.baseurl }}{% link _kb/instrument-
 
 [ESMA FIRDS and registers](https://registers.esma.europa.eu) · MiFIR RTS 22 (transaction reporting), RTS 23
 (reference data), RTS 25 (clock sync) · EMIR Refit validation rules (ESMA) · CPMI-IOSCO CDE guidance ·
-FCA FIRDS.
+FCA FIRDS ·
+[ESMA: MiFID II and MiFIR review](https://www.esma.europa.eu/trading/mifid-ii-and-mifir-review) ·
+[ESMA: consolidated tape providers](https://www.esma.europa.eu/esmas-activities/markets-and-infrastructure/consolidated-tape-providers) ·
+[ESMA final report on derivatives transparency (December 2025)](https://www.esma.europa.eu/press-news/esma-news/esma-finalises-technical-standards-derivatives-transparency-and-otc).

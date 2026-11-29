@@ -6,7 +6,7 @@ order: 10
 summary: The GLEIF LEI files (golden copy, deltas, relationships) and how national identifiers appear in LEI records.
 updated: 2025-11-11
 tags: [gleif, lei, national-identifiers]
-related: [reference-data/gleif-lei-csv-fields, entity-identifiers/overview]
+related: [reference-data/gleif-lei-csv-fields, entity-identifiers/overview, regulatory/fdta-joint-data-standards, regulatory/esap]
 redirect_from: [/finance/gleif/]
 ---
 

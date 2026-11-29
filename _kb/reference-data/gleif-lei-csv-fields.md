@@ -6,7 +6,7 @@ order: 11
 summary: Column list of the LEI golden-copy CSV, a matching Postgres table, and psql \COPY commands for LEI and registration-authority files.
 updated: 2025-11-11
 tags: [gleif, lei, postgres, scripts]
-related: [reference-data/gleif, data-management/fuzzy-matching]
+related: [reference-data/gleif, data-management/fuzzy-matching, regulatory/iso-20022-structured-addresses]
 redirect_from: [/finance/gleif-scripts/, /finance/gleif-scirpts/]
 ---
 

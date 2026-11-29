@@ -6,7 +6,7 @@ order: 40
 summary: The free, never-reused 12-character Financial Instrument Global Identifier and its three levels (venue FIGI, composite FIGI, share class FIGI), with format, check digit and OpenFIGI mapping.
 updated: 2026-11-28
 tags: [figi, bloomberg, openfigi, open-data, check-digit]
-related: [instrument-identifiers/bloomberg-identifiers, instrument-identifiers/overview, instrument-identifiers/corporate-actions-impact]
+related: [instrument-identifiers/bloomberg-identifiers, instrument-identifiers/overview, instrument-identifiers/corporate-actions-impact, regulatory/fdta-joint-data-standards]
 ---
 
 The **Financial Instrument Global Identifier** (FIGI) is an open, free identifier that covers almost every

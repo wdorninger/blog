@@ -6,7 +6,7 @@ order: 50
 summary: Direct vs consolidated vs vendor feeds (US SIPs and OPRA, the EU consolidated tapes for bonds and equities), the main protocols (FIX, FAST, ITCH, SBE / CME MDP 3.0, T7 EOBI), latency and normalisation, and how tick and end-of-day data are stored (kdb+, Parquet, DuckDB).
 updated: 2026-11-29
 tags: [market-data, feeds, protocols, fix, itch, consolidated-tape, tick-data]
-related: [market-data/level-1-vs-level-2, market-data/market-data-licensing, market-data/timezones-dst, market-data/market-data-quality]
+related: [market-data/level-1-vs-level-2, market-data/market-data-licensing, market-data/timezones-dst, market-data/market-data-quality, regulatory/us-equity-market-structure-rules]
 ---
 
 Market data reaches a firm in three ways: **directly** from each venue, through a **consolidated** feed that

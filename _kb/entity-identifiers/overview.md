@@ -6,7 +6,7 @@ order: 1
 summary: Where legal-entity identifiers come from — GLEIF, OpenCorporates, commercial providers and 40+ national business registers.
 updated: 2025-11-11
 tags: [lei, legal-entity, registers]
-related: [reference-data/gleif, entity-identifiers/siren, entity-identifiers/siret]
+related: [reference-data/gleif, entity-identifiers/siren, entity-identifiers/siret, regulatory/eu-amlr-amla]
 redirect_from: [/blog/entity-identifiers/]
 ---
 

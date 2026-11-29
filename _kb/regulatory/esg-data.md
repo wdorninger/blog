@@ -4,9 +4,9 @@ section: regulatory
 group: Sustainability
 order: 30
 summary: The ESG reference data landscape, covering SFDR and PAI indicators, the EU Taxonomy, CSRD/ESRS, ISSB standards, the European ESG Template, ESG ratings regulation and providers, and how ESG data links to entity and instrument identifiers.
-updated: 2026-11-28
+updated: 2026-11-29
 tags: [esg, sfdr, csrd, eu-taxonomy, issb, esg-ratings]
-related: [regulatory/bcbs-239, entity-identifiers/overview, classifications/industry-classifications]
+related: [regulatory/bcbs-239, entity-identifiers/overview, classifications/industry-classifications, regulatory/esap, regulatory/regulatory-calendar]
 ---
 
 ESG data is mostly **entity-level** data (emissions, policies, controversies, revenue by activity) that has to
@@ -26,6 +26,19 @@ Check the current legal status before relying on dates or scope below.</div>
 | **CSRD** / **ESRS** | Large and listed companies, phased in | Sustainability reporting under the European Sustainability Reporting Standards, with double materiality | Reported in XBRL (ESEF taxonomy). Will feed the **ESAP** (European Single Access Point) |
 | **ESG Ratings Regulation** (EU 2024/3005) | ESG rating providers operating in the EU | ESMA authorisation, transparency of methodology, conflict-of-interest rules | Applies from **2 July 2026** |
 | **Benchmarks** | Benchmark administrators | Climate Transition and Paris-Aligned Benchmarks (CTB, PAB) and ESG statements | Index methodology data |
+
+## What is changing (2025–2029)
+
+| Change | Status (November 2026) |
+|---|---|
+| **CSRD "stop-the-clock"** (Directive (EU) 2025/794) | In force: reporting for the second and third waves of companies postponed by two years |
+| **Omnibus content changes** to CSRD and CSDDD | Much narrower scope (only the largest companies), fewer ESRS data points, later CSDDD dates. Check the final published text |
+| **Simplified Taxonomy reporting** | Delegated act reducing Taxonomy templates and adding a materiality threshold |
+| **SFDR 2.0** (Commission proposal 20 November 2025) | Replaces Articles 8 and 9 with three categories: **Transition** (Art. 7), **ESG Basics** (Art. 8) and **Sustainable** (Art. 9), with minimum criteria and exclusions, and removes entity-level PAI statements. Council position June 2026, Parliament mandate autumn 2026; political agreement targeted for end 2026, application expected around **2029** |
+| **ESG Ratings Regulation** | Applies from 2 July 2026 |
+
+For data teams, SFDR 2.0 means a **new product classification field** with a transition period where both
+the old Article 6/8/9 and the new categories exist, and changes to the **EET** template.
 
 ## Global standards
 
@@ -65,4 +78,6 @@ Bloomberg ESG, CDP (climate disclosures), plus specialist and NGO datasets.
 ## Sources
 
 EUR-Lex (SFDR 2019/2088, Taxonomy 2020/852, CSRD 2022/2464, ESG Ratings 2024/3005) · EFRAG (ESRS) ·
-IFRS Foundation (ISSB) · FinDatEx (EET) · GHG Protocol · ESMA.
+IFRS Foundation (ISSB) · FinDatEx (EET) · GHG Protocol · ESMA ·
+[A&O Shearman: SFDR 2.0, the overhaul takes shape](https://www.aoshearman.com/en/insights/ao-shearman-in-luxembourg/sfdr-2-0-the-overhaul-takes-shape) ·
+[Linklaters: Parliament adopts SFDR 2.0 negotiating mandate](https://sustainablefutures.linklaters.com/post/102o4wd/eu-sfdr-2-0-parliament-adopts-its-negotiating-mandate-as-trilogues-get-the-gree).

@@ -6,7 +6,7 @@ order: 22
 summary: Exchange trading calendars vs payment and settlement calendars, half days and ad-hoc closures, TARGET closing days, joint calendars for currency pairs and cross-border instruments, holiday data sources, and a data model and tested Python example for combining calendars.
 updated: 2026-11-29
 tags: [calendars, holidays, settlement, business-days, market-data]
-related: [market-data/timezones-dst, fx/fx-spot-value-dates, fx/currency-conventions, fx/fx-settlement-cls]
+related: [market-data/timezones-dst, fx/fx-spot-value-dates, fx/currency-conventions, fx/fx-settlement-cls, regulatory/eu-t1-settlement]
 ---
 
 Almost every date calculation in finance (settlement dates, coupon dates, fixing dates, option expiries,
