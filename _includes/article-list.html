@@ -1,13 +1,15 @@
 {%- comment -%} Rows of KB articles or posts. Params: items, date ('updated' | 'date'), section (bool: show section name) {%- endcomment -%}
 <ul class="item-list">
 {%- for it in include.items %}
-  {%- if include.date == 'date' %}{% assign d = it.date %}{% else %}{% assign d = it.updated | default: it.date %}{% endif %}
+  {%- if include.date == 'date' %}{% assign al_date = it.date %}{% else %}{% assign al_date = it.updated | default: it.date %}{% endif %}
   <li>
     <a class="title" href="{{ it.url | relative_url }}">{{ it.title }}</a>
-    {%- if d %}<span class="date">{{ d | date: '%d %b %Y' }}</span>{% endif %}
-    {%- assign s = it.summary | default: it.excerpt | strip_html | truncate: 180 %}
-    {%- if include.section %}{% assign sec = site.data.sections | where: 'id', it.section | first %}{% endif %}
-    {%- if s != '' or sec %}<span class="summary">{% if include.section and sec %}{{ sec.title }} · {% endif %}{{ s }}</span>{% endif %}
+    {%- if al_date %}<span class="date">{{ al_date | date: '%d %b %Y' }}</span>{% endif %}
+    {%- comment %} Variable names are prefixed: Jekyll 3 includes share scope with the calling layout (which loops with `s`). {% endcomment %}
+    {%- assign al_summary = it.summary | default: it.excerpt | strip_html | truncate: 180 %}
+    {%- assign al_sec = nil %}
+    {%- if include.section %}{% assign al_sec = site.data.sections | where: 'id', it.section | first %}{% endif %}
+    {%- if al_summary != '' or al_sec %}<span class="summary">{% if al_sec %}{{ al_sec.title }} · {% endif %}{{ al_summary }}</span>{% endif %}
   </li>
 {%- endfor %}
 </ul>
