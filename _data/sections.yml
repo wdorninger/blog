@@ -14,10 +14,10 @@
   summary: "Industry and instrument classification: GICS, ICB, NACE, NAICS, SIC, ISIC, TRBC, BICS and CFI, with links to the official code lists."
 - id: market-data
   title: Market data
-  summary: "Level 1/2/3 data, time zones and daylight saving, timestamps, fixings and benchmark rates."
+  summary: "Level 1/2/3 data, price types and hierarchies, calendars, time zones and DST, fixings, risk-free rates, and market data licensing."
 - id: fx
   title: Foreign exchange
-  summary: "FX conventions for reference data: spot lag and value dates, forwards and swaps, NDFs, onshore/offshore currencies, quoting."
+  summary: "FX conventions for reference data: currency pairs, spot lag and value dates, forwards and swaps, NDFs, options and vol surfaces, pegs and currency events, settlement and CLS."
 - id: corporate-actions
   title: Corporate actions
   summary: "Event types and messaging, ISO 15022 MT564 and ISO 20022 seev."

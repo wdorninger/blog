@@ -6,6 +6,7 @@ order: 10
 summary: Top of book vs depth of book vs full order-by-order data — what each level contains and when you need it.
 updated: 2026-11-28
 tags: [market-data, order-book, level-2]
+related: [market-data/market-data-licensing, market-data/market-data-feeds-protocols]
 ---
 
 Market data is described in **levels**, by how much of the order book is visible.

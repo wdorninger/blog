@@ -6,7 +6,7 @@ order: 50
 summary: How each FX contract type (spot, outright, swap, NDF, option, future) is priced, what happens at maturity and settlement, and how positions are rolled (tom-next rolls, forward rolls, historical-rate rollovers, futures rolls).
 updated: 2026-11-28
 tags: [fx, lifecycle, settlement, roll, cls, futures]
-related: [fx/fx-forward-points-outrights, fx/fx-tenor-structure, fx/fx-volatility-surfaces, fx/fx-ndf-onshore-offshore, fx/fx-spot-value-dates]
+related: [fx/fx-forward-points-outrights, fx/fx-tenor-structure, fx/fx-volatility-surfaces, fx/fx-ndf-onshore-offshore, fx/fx-spot-value-dates, fx/fx-settlement-cls]
 ---
 
 ## Overview by contract

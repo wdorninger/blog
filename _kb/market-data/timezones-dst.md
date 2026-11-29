@@ -6,7 +6,7 @@ order: 20
 summary: UTC vs GMT vs local time, the IANA time-zone database, daylight-saving rules and the weeks when the US and Europe are out of step, trade date vs calendar date, timestamp precision rules (MiFID II RTS 25, CAT) and how to store times safely.
 updated: 2026-11-28
 tags: [time-zones, dst, utc, timestamps, market-data, iana-tz]
-related: [market-data/level-1-vs-level-2, market-data/fixings-benchmarks, fx/fx-spot-value-dates, reference-data/mic-iso-10383]
+related: [market-data/level-1-vs-level-2, market-data/fixings-benchmarks, fx/fx-spot-value-dates, reference-data/mic-iso-10383, market-data/trading-settlement-calendars]
 ---
 
 Markets open in **local time**, regulators want timestamps in **UTC**, and FX trade dates roll in **New York

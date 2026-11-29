@@ -6,7 +6,7 @@ order: 20
 summary: The reference data regulators require for trading and derivatives (FIRDS, ToTV, transparency data, instrument and venue identifiers, LEI rules), and the EMIR / CFTC trade-reporting identifiers.
 updated: 2026-11-28
 tags: [mifid-ii, mifir, emir, firds, regulatory-reporting, lei]
-related: [instrument-identifiers/derivative-identifiers, reference-data/mic-iso-10383, instrument-identifiers/isin, regulatory/bcbs-239]
+related: [instrument-identifiers/derivative-identifiers, reference-data/mic-iso-10383, instrument-identifiers/isin, regulatory/bcbs-239, fx/fx-regulation]
 ---
 
 ## MiFID II / MiFIR (EU, since January 2018; UK equivalent onshored)

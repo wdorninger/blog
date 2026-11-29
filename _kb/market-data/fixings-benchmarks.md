@@ -6,7 +6,7 @@ order: 30
 summary: The main FX fixings (WM/Reuters 4pm London, ECB reference rates), interest-rate benchmarks after LIBOR (SOFR, €STR, SONIA, TONA, SARON, EURIBOR), their publication times and the EU/UK Benchmarks Regulation.
 updated: 2026-11-28
 tags: [fixings, benchmarks, fx, interest-rates, bmr, libor-transition]
-related: [market-data/risk-free-rates, market-data/timezones-dst, fx/fx-ndf-onshore-offshore, regulatory/mifir-emir-reference-data]
+related: [market-data/risk-free-rates, market-data/timezones-dst, fx/fx-ndf-onshore-offshore, regulatory/mifir-emir-reference-data, market-data/price-types-and-hierarchies, fx/fx-market-structure]
 ---
 
 A **fixing** is a reference price published once at a defined time by a defined methodology. Valuations,

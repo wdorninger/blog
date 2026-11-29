@@ -6,7 +6,7 @@ order: 10
 summary: How FX value dates are calculated (T+2, T+1 and T+0 exceptions, holiday rules, USD holidays, Arab-currency weekends and split settlement, the 5pm New York roll and its local times through the year), trade date vs value date, holiday data sources, and the standard tenors.
 updated: 2026-11-28
 tags: [fx, value-dates, spot, tenors, calendars, holidays]
-related: [fx/fx-tenor-structure, fx/fx-forward-points-outrights, fx/fx-forwards-swaps, fx/fx-ndf-onshore-offshore, fx/fx-quoting-conventions, market-data/timezones-dst]
+related: [fx/fx-tenor-structure, fx/fx-forward-points-outrights, fx/fx-forwards-swaps, fx/fx-ndf-onshore-offshore, fx/fx-quoting-conventions, market-data/timezones-dst, fx/fx-currency-pair-reference-data, market-data/trading-settlement-calendars]
 ---
 
 The **value date** is the day both currencies of an FX trade are actually paid. Value-date logic is the core

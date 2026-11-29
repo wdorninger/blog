@@ -6,7 +6,7 @@ order: 40
 summary: The overnight risk-free reference rates that replaced LIBOR (SOFR, €STR, SONIA, TONA, SARON, CORRA, AONIA and 25+ others), with administrator, secured or unsecured, publication time, history start, term rates, and links to the official pages and historical data.
 updated: 2026-11-28
 tags: [rfr, sofr, sonia, estr, tona, saron, libor-transition, interest-rates, historical-data]
-related: [market-data/fixings-benchmarks, fx/currency-conventions, fx/fx-forward-points-outrights, regulatory/bcbs-239]
+related: [market-data/fixings-benchmarks, fx/currency-conventions, fx/fx-forward-points-outrights, regulatory/bcbs-239, market-data/yield-curve-construction, market-data/credit-inflation-curves]
 ---
 
 **Risk-free rates** (RFRs, also called *overnight index rates*) are overnight interest-rate benchmarks based on

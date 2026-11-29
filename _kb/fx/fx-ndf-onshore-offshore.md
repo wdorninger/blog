@@ -6,7 +6,7 @@ order: 30
 summary: How non-deliverable forwards work (fixing date, fixing source, cash settlement), which currencies trade as NDFs, and onshore vs offshore markets such as CNY/CNH, INR, KRW, TWD and BRL.
 updated: 2026-11-28
 tags: [fx, ndf, cnh, onshore, offshore, fixings, emerging-markets]
-related: [fx/fx-forwards-swaps, fx/fx-spot-value-dates, market-data/fixings-benchmarks, reference-data/currencies-iso-4217]
+related: [fx/fx-forwards-swaps, fx/fx-spot-value-dates, market-data/fixings-benchmarks, reference-data/currencies-iso-4217, fx/fx-pegs-regimes-currency-events]
 ---
 
 ## Deliverable vs non-deliverable

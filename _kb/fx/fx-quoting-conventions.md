@@ -6,7 +6,7 @@ order: 5
 summary: Currency pair order (CCY1/CCY2 precedence), base vs terms, big figures and pips, decimal places, half pips, amounts in CCY1, triangulation of cross rates, market nicknames and electronic trading venues.
 updated: 2026-11-28
 tags: [fx, quoting, currency-pairs, pips, cross-rates]
-related: [fx/fx-spot-value-dates, fx/fx-forwards-swaps, reference-data/currencies-iso-4217]
+related: [fx/fx-spot-value-dates, fx/fx-forwards-swaps, reference-data/currencies-iso-4217, fx/fx-currency-pair-reference-data, fx/fx-market-structure]
 ---
 
 Based on London FX's [currency precedence](http://www.londonfx.co.uk/quoting.html),

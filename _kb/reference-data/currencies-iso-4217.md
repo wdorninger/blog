@@ -6,7 +6,7 @@ order: 3
 summary: ISO 4217 alphabetic and numeric codes, minor units, funds and precious-metal codes, recent redenominations, non-ISO market codes such as CNH, and where to get the official list.
 updated: 2026-11-28
 tags: [iso-4217, currencies, code-lists, fx]
-related: [fx/currency-conventions, reference-data/countries-iso-3166, fx/fx-quoting-conventions, fx/fx-ndf-onshore-offshore]
+related: [fx/currency-conventions, reference-data/countries-iso-3166, fx/fx-quoting-conventions, fx/fx-ndf-onshore-offshore, fx/fx-pegs-regimes-currency-events]
 ---
 
 ## ISO 4217 at a glance

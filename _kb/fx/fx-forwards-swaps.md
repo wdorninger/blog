@@ -6,7 +6,7 @@ order: 20
 summary: Forward points as an interest-rate differential, outright forwards vs FX swaps, near and far legs, forward-forwards, LHS/RHS, why the forward market quotes everything against USD, and cross-currency forward points.
 updated: 2026-11-28
 tags: [fx, forwards, fx-swaps, forward-points, outright]
-related: [fx/fx-forward-points-outrights, fx/fx-tenor-structure, fx/fx-contract-lifecycle, fx/fx-spot-value-dates, fx/fx-ndf-onshore-offshore]
+related: [fx/fx-forward-points-outrights, fx/fx-tenor-structure, fx/fx-contract-lifecycle, fx/fx-spot-value-dates, fx/fx-ndf-onshore-offshore, fx/fx-cross-currency-swaps-basis]
 ---
 
 Summary based on [London FX: Forwards](http://www.londonfx.co.uk/forwards.html), with additional

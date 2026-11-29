@@ -6,7 +6,7 @@ order: 40
 summary: How FX option volatility is quoted (ATM, risk reversals, butterflies by delta and tenor), how a smile and a surface are built and interpolated, how options are priced (Garman-Kohlhagen), and how equity, rates and commodity volatility differ.
 updated: 2026-11-28
 tags: [fx, options, volatility, vol-surface, smile, garman-kohlhagen]
-related: [fx/fx-tenor-structure, fx/fx-forward-points-outrights, fx/fx-contract-lifecycle, market-data/timezones-dst]
+related: [fx/fx-tenor-structure, fx/fx-forward-points-outrights, fx/fx-contract-lifecycle, market-data/timezones-dst, fx/fx-options-conventions]
 ---
 
 Option prices are quoted in **implied volatility**, not in currency. A **volatility curve** gives at-the-money

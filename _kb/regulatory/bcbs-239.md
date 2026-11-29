@@ -6,7 +6,7 @@ order: 10
 summary: The Basel Committee's 14 principles for risk data aggregation and risk reporting, what they mean for reference data (golden sources, lineage, reconciliation, timeliness), and the related Basel III / FRTB data requirements.
 updated: 2026-11-28
 tags: [bcbs-239, basel, risk-data, data-governance, lineage]
-related: [regulatory/mifir-emir-reference-data, regulatory/esg-data, data-management/fuzzy-matching]
+related: [regulatory/mifir-emir-reference-data, regulatory/esg-data, data-management/fuzzy-matching, market-data/market-data-quality]
 ---
 
 **BCBS 239** is the Basel Committee on Banking Supervision's *Principles for effective risk data aggregation
